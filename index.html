@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roberto Clipperton – Bewerbung Curator of Media | Mirage RP</title>
+<meta name="description" content="Bewerbung von Roberto Clipperton als Curator of Media auf Mirage Roleplay.">
+<meta property="og:title" content="Roberto Clipperton – Curator of Media">
+<meta property="og:description" content="Bewerbung für das Media Management auf Mirage Roleplay.">
+<meta property="og:image" content="portrait.png">
+<link rel="icon" href="portrait.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0e0c15;
+    --bg-2: #15111f;
+    --card: #1e1729;
+    --card-2: #251c33;
+    --line: #2f2541;
+    --text: #f3eefc;
+    --muted: #b9adcf;
+    --purple: #8b5cf6;
+    --magenta: #d946ef;
+    --orange: #f59e0b;
+    --glow: 0 0 40px rgba(217, 70, 239, .35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+  ::selection { background: var(--magenta); color: #fff; }
+
+  /* Hintergrund: Glow-Blobs + Grid */
+  .bg {
+    position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(600px 400px at 85% 10%, rgba(139, 92, 246, .22), transparent 70%),
+      radial-gradient(500px 500px at 10% 60%, rgba(217, 70, 239, .14), transparent 70%),
+      radial-gradient(700px 400px at 70% 100%, rgba(139, 92, 246, .16), transparent 70%),
+      var(--bg);
+  }
+  .bg::after {
+    content: ""; position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse at center, #000 30%, transparent 80%);
+  }
+  .topline { position: fixed; top: 0; left: 0; right: 0; height: 4px; z-index: 60;
+    background: linear-gradient(90deg, var(--purple), var(--magenta)); }
+  .progress { position: fixed; top: 0; left: 0; height: 4px; z-index: 61; width: 0;
+    background: var(--orange); box-shadow: 0 0 12px var(--orange); }
+
+  /* Nav */
+  nav {
+    position: fixed; top: 4px; left: 0; right: 0; z-index: 50;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px clamp(20px, 5vw, 64px);
+    background: rgba(14, 12, 21, .7);
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  .brand { display: flex; align-items: center; gap: 12px; font-size: 12px; font-weight: 600;
+    letter-spacing: .14em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+  .brand::before { content: ""; width: 4px; height: 20px; background: var(--orange); border-radius: 2px; }
+  .brand b { color: var(--text); }
+  .nav-links { display: flex; gap: 6px; list-style: none; }
+  .nav-links a {
+    color: var(--muted); text-decoration: none; font-size: 13px; font-weight: 500;
+    padding: 8px 14px; border-radius: 999px; transition: .2s;
+  }
+  .nav-links a:hover, .nav-links a.active { color: #fff; background: rgba(139, 92, 246, .18); }
+
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 48px); }
+
+  /* Hero */
+  .hero {
+    min-height: 100vh; display: grid; grid-template-columns: 1.05fr .95fr;
+    align-items: center; gap: clamp(32px, 6vw, 80px); padding-top: 110px; padding-bottom: 60px;
+  }
+  .kicker { font-size: 13px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--magenta); }
+  .hero h1 {
+    font-size: clamp(44px, 7.5vw, 92px); line-height: 1; font-weight: 800; letter-spacing: -.03em;
+    margin: 18px 0 22px;
+  }
+  .hero h1 span {
+    background: linear-gradient(100deg, #fff 10%, #e9b8ff 45%, var(--magenta) 75%, var(--purple));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .script {
+    font-family: "Great Vibes", cursive; font-size: clamp(34px, 4.5vw, 52px); color: #fff;
+    text-shadow: 0 0 8px var(--magenta), 0 0 24px var(--magenta), 0 0 48px rgba(217,70,239,.6);
+    line-height: 1.1;
+  }
+  .hero p.lead { color: var(--muted); max-width: 480px; margin-top: 18px; font-size: 17px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+  .chip {
+    font-size: 13px; font-weight: 500; padding: 9px 16px; border-radius: 999px;
+    background: var(--card); border: 1px solid var(--line); color: var(--text);
+  }
+  .chip i { font-style: normal; color: var(--magenta); margin-right: 6px; }
+  .cta { display: inline-flex; align-items: center; gap: 10px; margin-top: 36px;
+    padding: 14px 26px; border-radius: 12px; font-weight: 600; color: #fff; text-decoration: none;
+    background: linear-gradient(135deg, var(--purple), var(--magenta)); box-shadow: var(--glow);
+    transition: transform .2s, box-shadow .2s; }
+  .cta:hover { transform: translateY(-2px); box-shadow: 0 0 60px rgba(217,70,239,.55); }
+
+  .portrait { position: relative; justify-self: center; width: min(460px, 100%); }
+  .portrait::before {
+    content: ""; position: absolute; inset: -3px; border-radius: 26px; z-index: 0;
+    background: conic-gradient(from var(--a, 0deg), var(--purple), var(--magenta), var(--orange), var(--purple));
+    animation: spin 6s linear infinite; filter: blur(2px);
+  }
+  .portrait::after {
+    content: ""; position: absolute; inset: -40px; z-index: -1; border-radius: 50%;
+    background: radial-gradient(circle, rgba(217,70,239,.35), transparent 65%);
+    animation: pulse 4s ease-in-out infinite;
+  }
+  .portrait img { position: relative; z-index: 1; display: block; width: 100%; aspect-ratio: 1;
+    object-fit: cover; border-radius: 24px; border: 4px solid var(--bg); }
+  @property --a { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+  @keyframes spin { to { --a: 360deg; } }
+  @keyframes pulse { 50% { opacity: .55; transform: scale(.94); } }
+
+  .scroll-hint { position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%);
+    font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--muted);
+    display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .scroll-hint::after { content: ""; width: 1px; height: 36px;
+    background: linear-gradient(var(--magenta), transparent); animation: drop 1.8s infinite; }
+  @keyframes drop { 0% { transform: scaleY(0); transform-origin: top; } 50% { transform: scaleY(1); transform-origin: top; }
+    51% { transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
+
+  /* Sections */
+  section.block { padding: clamp(80px, 12vh, 130px) 0; position: relative; }
+  .head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; margin-bottom: 44px; }
+  .head h2 { font-size: clamp(34px, 5vw, 58px); font-weight: 800; letter-spacing: -.025em; line-height: 1.05; margin-top: 10px; }
+  .num { font-size: clamp(70px, 12vw, 150px); font-weight: 800; line-height: .8; letter-spacing: -.05em;
+    color: transparent; -webkit-text-stroke: 1px rgba(185, 173, 207, .22); user-select: none; }
+
+  .grid { display: grid; gap: 22px; }
+  .g2 { grid-template-columns: repeat(2, 1fr); }
+  .g3 { grid-template-columns: repeat(3, 1fr); }
+
+  .card {
+    position: relative; padding: 30px 30px 32px; border-radius: 18px;
+    background: linear-gradient(160deg, var(--card-2), var(--card));
+    border: 1px solid var(--line); border-left: 3px solid var(--purple);
+    transition: transform .3s, border-color .3s, box-shadow .3s; overflow: hidden;
+  }
+  .card::before {
+    content: ""; position: absolute; inset: 0; opacity: 0; transition: opacity .3s; pointer-events: none;
+    background: radial-gradient(400px circle at var(--mx, 50%) var(--my, 0%), rgba(217,70,239,.14), transparent 60%);
+  }
+  .card:hover { transform: translateY(-4px); border-color: rgba(217,70,239,.5); box-shadow: 0 20px 50px -20px rgba(139,92,246,.5); }
+  .card:hover::before { opacity: 1; }
+  .card .ico { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; margin-bottom: 18px;
+    background: rgba(139, 92, 246, .16); color: var(--magenta); }
+  .card .ico svg { width: 22px; height: 22px; }
+  .card h3 { font-size: 20px; font-weight: 600; margin-bottom: 12px; }
+  .card p { color: var(--muted); font-size: 15.5px; }
+
+  dl.facts { display: grid; grid-template-columns: auto 1fr; gap: 12px 22px; font-size: 15.5px; }
+  dl.facts dt { color: var(--muted); }
+  dl.facts dd { font-weight: 500; }
+  .badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 13px;
+    background: rgba(217,70,239,.15); color: #f0abfc; border: 1px solid rgba(217,70,239,.35); }
+
+  ul.times { list-style: none; display: grid; gap: 10px; }
+  ul.times li { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0;
+    border-bottom: 1px dashed var(--line); font-size: 15.5px; }
+  ul.times li:last-child { border-bottom: 0; }
+  ul.times span { color: var(--muted); }
+  ul.times b { font-weight: 500; text-align: right; }
+
+  .timeline { display: grid; gap: 14px; margin-top: 6px; }
+  .tl { display: flex; gap: 14px; align-items: flex-start; }
+  .tl::before { content: ""; flex: none; width: 10px; height: 10px; margin-top: 8px; border-radius: 50%;
+    background: var(--magenta); box-shadow: 0 0 12px var(--magenta); }
+  .tl small { display: block; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--magenta); font-weight: 600; }
+  .tl div { color: var(--muted); font-size: 15.5px; }
+  .tl strong { color: var(--text); font-weight: 500; }
+
+  .span2 { grid-column: span 2; }
+
+  /* Schlusswort */
+  .outro { text-align: center; padding: clamp(90px, 14vh, 150px) 0 60px; }
+  .outro .kicker { display: block; margin-bottom: 16px; }
+  .outro h2 { font-size: clamp(30px, 4.5vw, 52px); font-weight: 800; letter-spacing: -.02em; max-width: 760px; margin: 0 auto; line-height: 1.15; }
+  .outro .script { margin-top: 30px; display: inline-block; }
+  .contact { display: inline-flex; align-items: center; gap: 12px; margin-top: 36px; padding: 14px 22px;
+    border-radius: 14px; background: var(--card); border: 1px solid var(--line); cursor: pointer; color: var(--text);
+    font: inherit; font-weight: 500; transition: .2s; }
+  .contact:hover { border-color: var(--magenta); box-shadow: var(--glow); }
+  .contact svg { width: 22px; height: 22px; color: #8b9cf6; }
+  .contact small { color: var(--muted); font-size: 12px; }
+
+  footer { border-top: 1px solid var(--line); padding: 26px 0 34px; }
+  footer .wrap { display: flex; justify-content: space-between; font-size: 12px; letter-spacing: .12em;
+    text-transform: uppercase; color: var(--muted); }
+  footer b { color: var(--magenta); }
+
+  /* Reveal */
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1); }
+  .reveal.in { opacity: 1; transform: none; }
+  .d1 { transition-delay: .1s; } .d2 { transition-delay: .2s; } .d3 { transition-delay: .3s; }
+
+  @media (max-width: 900px) {
+    .hero { grid-template-columns: 1fr; text-align: center; padding-top: 120px; }
+    .hero p.lead { margin-left: auto; margin-right: auto; }
+    .chips { justify-content: center; }
+    .portrait { order: -1; width: min(340px, 86%); }
+    .g2, .g3 { grid-template-columns: 1fr; }
+    .span2 { grid-column: auto; }
+    .nav-links { display: none; }
+    .scroll-hint { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .reveal { opacity: 1; transform: none; }
+  }
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<div class="topline"></div>
+<div class="progress" id="progress"></div>
+
+<nav>
+  <a class="brand" href="#top"><b>Mirage Roleplay</b>&nbsp;/&nbsp;Media</a>
+  <ul class="nav-links">
+    <li><a href="#profil">Profil</a></li>
+    <li><a href="#erfahrung">Erfahrung</a></li>
+    <li><a href="#motivation">Motivation</a></li>
+    <li><a href="#konzept">Konzept</a></li>
+  </ul>
+</nav>
+
+<header id="top" class="wrap hero">
+  <div>
+    <div class="kicker reveal">Bewerbung / 2026</div>
+    <h1 class="reveal d1"><span>Curator<br>of Media</span></h1>
+    <div class="script reveal d2">Roberto Clipperton</div>
+    <p class="lead reveal d2">Bewerbung für das Media Management auf Mirage RP – Creator gewinnen, betreuen und gemeinsam Content auf die Beine stellen.</p>
+    <div class="chips reveal d3">
+      <span class="chip"><i>●</i>Mirage RP</span>
+      <span class="chip"><i>●</i>Media Management</span>
+      <span class="chip"><i>●</i>Junior Administrator</span>
+    </div>
+    <a class="cta reveal d3" href="#profil">Bewerbung ansehen
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+    </a>
+  </div>
+  <div class="portrait reveal d1">
+    <img src="portrait.png" alt="Roberto Clipperton">
+  </div>
+  <div class="scroll-hint">Scroll</div>
+</header>
+
+<main>
+  <!-- 01 Profil -->
+  <section id="profil" class="block">
+    <div class="wrap">
+      <div class="head reveal">
+        <div><div class="kicker">01 / Profil</div><h2>Über mich</h2></div>
+        <div class="num">01</div>
+      </div>
+      <div class="grid g2">
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div>
+          <h3>Persönliche Angaben</h3>
+          <dl class="facts">
+            <dt>IC-Name</dt><dd>Roberto Clipperton</dd>
+            <dt>Alter</dt><dd>18 Jahre</dd>
+            <dt>Discord</dt><dd>mr.ghost.x</dd>
+            <dt>Aktueller Rang</dt><dd><span class="badge">Junior Administrator</span></dd>
+          </dl>
+        </article>
+        <article class="card reveal d1">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>Onlinezeiten</h3>
+          <ul class="times">
+            <li><span>Montag &amp; Dienstag</span><b>17:30 – 22:00 Uhr</b></li>
+            <li><span>Mittwoch &amp; Donnerstag</span><b>20:00 – 22:00 Uhr</b></li>
+            <li><span>Freitag</span><b>17:00 – mind. Mitternacht</b></li>
+            <li><span>Samstag &amp; Sonntag</span><b>ca. 8–10 Std. pro Tag</b></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 Erfahrung -->
+  <section id="erfahrung" class="block">
+    <div class="wrap">
+      <div class="head reveal">
+        <div><div class="kicker">02 / Erfahrung</div><h2>Was ich mitbringe</h2></div>
+        <div class="num">02</div>
+      </div>
+      <div class="grid g2">
+        <article class="card reveal span2">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></div>
+          <h3>Bisherige Erfahrungen</h3>
+          <div class="timeline">
+            <div class="tl"><div><small>Mirage RP DE01</small><strong>HR-Leitung</strong> im FIB</div></div>
+            <div class="tl"><div><small>Grand RP DE01</small><strong>Government-Leitung</strong>, Leitung des <strong>USSS</strong> und <strong>Innenminister</strong></div></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg></div>
+          <h3>Meine Stärken</h3>
+          <p>Ich spreche offen, halte Absprachen ein und höre bei Unklarheiten zuerst zu.</p>
+        </article>
+        <article class="card reveal d1">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div>
+          <h3>Meine Schwächen</h3>
+          <p>Manchmal bin ich zu direkt, wenn ich ehrlich meine Meinung sage. Außerdem feile ich manchmal zu lange an Details.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 Motivation -->
+  <section id="motivation" class="block">
+    <div class="wrap">
+      <div class="head reveal">
+        <div><div class="kicker">03 / Motivation</div><h2>Warum Media?</h2></div>
+        <div class="num">03</div>
+      </div>
+      <div class="grid g2">
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></div>
+          <h3>Meine Motivation</h3>
+          <p>Ich möchte den Media-Bereich auf Mirage übernehmen, weil ich gerne mit Menschen zusammenarbeite und die Erfahrung aus meinen bisherigen Leitungsrollen einbringen möchte. Mich reizt die Aufgabe, neue Creator für Mirage zu gewinnen und für die bestehenden Medias da zu sein, wenn sie Fragen oder Ideen haben.</p>
+        </article>
+        <article class="card reveal d1">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
+          <h3>Meine Ziele</h3>
+          <p>Ich möchte, dass Creator schnell wissen, an wen sie sich wenden können und was nach ihrer Bewerbung passiert. Neue Creator würde ich gezielt ansprechen. Bei den bestehenden Medias würde ich nachfragen, was gut läuft, wo sie Unterstützung brauchen und welche Ideen wir gemeinsam umsetzen könnten.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 Konzept -->
+  <section id="konzept" class="block">
+    <div class="wrap">
+      <div class="head reveal">
+        <div><div class="kicker">04 / Konzept</div><h2>Meine Ideen für Mirage</h2></div>
+        <div class="num">04</div>
+      </div>
+      <div class="grid g3">
+        <article class="card reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></div>
+          <h3>Recruiting &amp; Betreuung</h3>
+          <p>Ich würde passende Creator persönlich anschreiben und ihnen kurz zeigen, was sie auf Mirage erwartet. Nach der Aufnahme hätten sie eine feste Ansprechperson.</p>
+        </article>
+        <article class="card reveal d1">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m22 8-6 4 6 4z"/></svg></div>
+          <h3>Content &amp; Kooperationen</h3>
+          <p>Für TikTok wären kurze RP-Highlights eine Idee. Auf Twitch oder YouTube könnten mehrere Creator gemeinsam ein RP-Event begleiten.</p>
+        </article>
+        <article class="card reveal d2">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+          <h3>Organisation &amp; Feedback</h3>
+          <p>Ich würde Anfragen und Absprachen zentral festhalten und nach gemeinsamen Aktionen kurz Feedback einholen.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schlusswort -->
+  <section class="outro wrap">
+    <span class="kicker reveal">Schlusswort</span>
+    <h2 class="reveal d1">Danke fürs Lesen. Ich würde mich über eine Rückmeldung freuen.</h2>
+    <div class="script reveal d2">Roberto Clipperton</div><br>
+    <button class="contact reveal d3" id="discord" type="button" title="Discord-Namen kopieren">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.4C.6 9 0 13.6.3 18.1a19.9 19.9 0 0 0 6 3l1.3-2a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12 0l.5.4c-.6.4-1.3.7-2 1l1.3 2a19.8 19.8 0 0 0 6-3c.5-5.2-.8-9.7-3.6-13.7zM8.5 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm7 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg>
+      <span>mr.ghost.x <small id="copyhint">– klicken zum Kopieren</small></span>
+    </button>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>Roberto Clipperton / Bewerbung</span><b>Mirage RP • Media</b></div>
+</footer>
+
+<script>
+  // Reveal beim Scrollen
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: .15 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Scroll-Fortschritt + aktiver Nav-Link
+  const bar = document.getElementById('progress');
+  const links = [...document.querySelectorAll('.nav-links a')];
+  addEventListener('scroll', () => {
+    const h = document.documentElement;
+    bar.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + '%';
+    let cur = '';
+    document.querySelectorAll('section.block').forEach(s => { if (s.getBoundingClientRect().top < innerHeight * .4) cur = s.id; });
+    links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + cur));
+  }, { passive: true });
+
+  // Glow folgt der Maus auf Karten
+  document.querySelectorAll('.card').forEach(c => c.addEventListener('pointermove', e => {
+    const r = c.getBoundingClientRect();
+    c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+    c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+  }));
+
+  // Discord-Name kopieren
+  document.getElementById('discord').addEventListener('click', async () => {
+    const hint = document.getElementById('copyhint');
+    try { await navigator.clipboard.writeText('mr.ghost.x'); hint.textContent = '– kopiert ✓'; }
+    catch { hint.textContent = '– mr.ghost.x'; }
+    setTimeout(() => hint.textContent = '– klicken zum Kopieren', 2000);
+  });
+</script>
+</body>
+</html>
